@@ -1,4 +1,5 @@
-Welcome to the Wiki page of fo2-decompiled.
+![home](https://user-images.githubusercontent.com/114367743/224561146-6ad15374-a257-4519-9202-f37bf4a35b53.png)
+# Welcome to the Wiki page of fo2-decompiled.
 
 Here you can find a list of useful tools, tutorials, documentation to ease out the modding experience for Flatout 2!
 
