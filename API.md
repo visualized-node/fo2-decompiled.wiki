@@ -93,6 +93,7 @@ Returns the SAFEPOS of two 2 POS values added together
 function MakeSafePos(Pos)
     return SAFEPOS(Pos[1], Pos[2])
 end
+```
 
 # Enums
 
